@@ -85,7 +85,7 @@ Query: ${query}`;
                 <div className="flex items-start gap-4">
                   <div className="text-gold-500 mt-1"><Mail size={20} /></div>
                   <div>
-                    <p className="text-gray-300">contact@mambiaalliances.com</p>
+                    <p className="text-gray-300">contact@xyz.com</p>
                   </div>
                 </div>
               </div>
